@@ -1,0 +1,13 @@
+flask
+flask-cors
+flask-sqlalchemy
+flask-jwt-extended
+flask-socketio
+flask-bcrypt
+psycopg2-binary
+pandas
+openpyxl
+redis
+gunicorn
+python-dotenv
+eventlet
